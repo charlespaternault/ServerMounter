@@ -1,0 +1,319 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* ServerMounterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000001 /* ServerMounterApp.swift */; };
+		A10000010000000000000002 /* ServerProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000002 /* ServerProfile.swift */; };
+		A10000010000000000000003 /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000003 /* ProfileStore.swift */; };
+		A10000010000000000000004 /* MountService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000004 /* MountService.swift */; };
+		A10000010000000000000005 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000005 /* SettingsView.swift */; };
+		A10000010000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000007 /* Assets.xcassets */; };
+		A10000010000000000000008 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000010 /* AppDelegate.swift */; };
+		A10000010000000000000009 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000011 /* StatusBarController.swift */; };
+		A10000010000000000000010 /* FinderSidebarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000012 /* FinderSidebarService.swift */; };
+		A10000010000000000000011 /* CoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000020000000000000013 /* CoreServices.framework */; };
+		A10000010000000000000012 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000014 /* KeychainService.swift */; };
+		A10000010000000000000013 /* SMBNetFSMounter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000020000000000000015 /* SMBNetFSMounter.swift */; };
+		A10000010000000000000014 /* NetFS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000020000000000000016 /* NetFS.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000020000000000000001 /* ServerMounterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerMounterApp.swift; sourceTree = "<group>"; };
+		A10000020000000000000002 /* ServerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerProfile.swift; sourceTree = "<group>"; };
+		A10000020000000000000003 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		A10000020000000000000004 /* MountService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MountService.swift; sourceTree = "<group>"; };
+		A10000020000000000000005 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A10000020000000000000010 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A10000020000000000000011 /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		A10000020000000000000012 /* FinderSidebarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinderSidebarService.swift; sourceTree = "<group>"; };
+		A10000020000000000000013 /* CoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreServices.framework; path = System/Library/Frameworks/CoreServices.framework; sourceTree = SDKROOT; };
+		A10000020000000000000014 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		A10000020000000000000015 /* SMBNetFSMounter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMBNetFSMounter.swift; sourceTree = "<group>"; };
+		A10000020000000000000016 /* NetFS.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetFS.framework; path = System/Library/Frameworks/NetFS.framework; sourceTree = SDKROOT; };
+		A10000020000000000000007 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000020000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000020000000000000009 /* ServeurBar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ServeurBar.entitlements; sourceTree = "<group>"; };
+		A10000030000000000000001 /* ServerMounter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ServerMounter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000040000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000011 /* CoreServices.framework in Frameworks */,
+				A10000010000000000000014 /* NetFS.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000050000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A10000050000000000000002 /* ServeurBar */,
+				A10000050000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000050000000000000002 /* ServeurBar */ = {
+			isa = PBXGroup;
+			children = (
+				A10000020000000000000001 /* ServerMounterApp.swift */,
+				A10000020000000000000010 /* AppDelegate.swift */,
+				A10000020000000000000011 /* StatusBarController.swift */,
+				A10000050000000000000004 /* Models */,
+				A10000050000000000000005 /* Services */,
+				A10000050000000000000006 /* Views */,
+				A10000020000000000000007 /* Assets.xcassets */,
+				A10000020000000000000008 /* Info.plist */,
+				A10000020000000000000009 /* ServeurBar.entitlements */,
+			);
+			path = ServeurBar;
+			sourceTree = "<group>";
+		};
+		A10000050000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000030000000000000001 /* ServerMounter.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000050000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000020000000000000002 /* ServerProfile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10000050000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000020000000000000003 /* ProfileStore.swift */,
+				A10000020000000000000004 /* MountService.swift */,
+				A10000020000000000000012 /* FinderSidebarService.swift */,
+				A10000020000000000000014 /* KeychainService.swift */,
+				A10000020000000000000015 /* SMBNetFSMounter.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000050000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000020000000000000005 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000060000000000000001 /* ServerMounter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000090000000000000003 /* Build configuration list for PBXNativeTarget "ServerMounter" */;
+			buildPhases = (
+				A10000070000000000000001 /* Sources */,
+				A10000040000000000000001 /* Frameworks */,
+				A10000080000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ServerMounter;
+			productName = ServerMounter;
+			productReference = A10000030000000000000001 /* ServerMounter.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A100000A0000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A10000060000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000090000000000000001 /* Build configuration list for PBXProject "ServeurBar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				Base,
+			);
+			mainGroup = A10000050000000000000001;
+			productRefGroup = A10000050000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000060000000000000001 /* ServerMounter */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000080000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000007 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000070000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* ServerMounterApp.swift in Sources */,
+				A10000010000000000000008 /* AppDelegate.swift in Sources */,
+				A10000010000000000000009 /* StatusBarController.swift in Sources */,
+				A10000010000000000000002 /* ServerProfile.swift in Sources */,
+				A10000010000000000000003 /* ProfileStore.swift in Sources */,
+				A10000010000000000000004 /* MountService.swift in Sources */,
+				A10000010000000000000010 /* FinderSidebarService.swift in Sources */,
+				A10000010000000000000012 /* KeychainService.swift in Sources */,
+				A10000010000000000000013 /* SMBNetFSMounter.swift in Sources */,
+				A10000010000000000000005 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A100000B0000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A100000B0000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A100000B0000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ServeurBar/ServeurBar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ServeurBar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.servermounter.app;
+				PRODUCT_NAME = ServerMounter;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A100000B0000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ServeurBar/ServeurBar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ServeurBar/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.servermounter.app;
+				PRODUCT_NAME = ServerMounter;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000090000000000000001 /* Build configuration list for PBXProject "ServeurBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000B0000000000000001 /* Debug */,
+				A100000B0000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000090000000000000003 /* Build configuration list for PBXNativeTarget "ServerMounter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000B0000000000000003 /* Debug */,
+				A100000B0000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A100000A0000000000000001 /* Project object */;
+}
